@@ -117,8 +117,6 @@ These are global classes and can be used directly in Markdown:
 </div>
 ```
 
-
-
 ### Components
 
 **`HomePage`** is used only by `docs/index.md` and `docs/zh/index.md`. Those pages

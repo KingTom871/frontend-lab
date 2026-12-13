@@ -63,20 +63,20 @@ import './styles/vp.css'
 
 Token 定义在 `styles/fl.css`，暗色主题在 `.dark` 下覆盖。写样式时优先用 token，不要重复写十六进制色值。
 
-| Token                 | 亮色        | 用途             |
-| --------------------- | --------- | -------------- |
-| `--fl-bg`             | `#f7f5f0` | 页面背景           |
-| `--fl-surface`        | `#fffdf8` | 卡片、抬升表面        |
-| `--fl-ink`            | `#1c1917` | 主文字            |
-| `--fl-muted`          | `#6b6560` | 次级文字           |
-| `--fl-line`           | `#e3ddd3` | 分隔线、边框         |
-| `--fl-accent`         | `#4338ca` | 链接、强调、激活态      |
-| `--fl-accent-soft`    | —         | hover 和提示块的浅色底 |
-| `--fl-radius`         | `14px`    | 卡片和内容块圆角       |
-| `--fl-terminal-bg`    | `#161513` | 终端背景（刻意保持深色）   |
-| `--fl-terminal-line`  | `#35312b` | 终端边框           |
-| `--fl-terminal-ink`   | `#f5f2ea` | 终端文字           |
-| `--fl-terminal-muted` | `#a8a29a` | 终端次级文字         |
+| Token                 | 亮色      | 用途                     |
+| --------------------- | --------- | ------------------------ |
+| `--fl-bg`             | `#f7f5f0` | 页面背景                 |
+| `--fl-surface`        | `#fffdf8` | 卡片、抬升表面           |
+| `--fl-ink`            | `#1c1917` | 主文字                   |
+| `--fl-muted`          | `#6b6560` | 次级文字                 |
+| `--fl-line`           | `#e3ddd3` | 分隔线、边框             |
+| `--fl-accent`         | `#4338ca` | 链接、强调、激活态       |
+| `--fl-accent-soft`    | —         | hover 和提示块的浅色底   |
+| `--fl-radius`         | `14px`    | 卡片和内容块圆角         |
+| `--fl-terminal-bg`    | `#161513` | 终端背景（刻意保持深色） |
+| `--fl-terminal-line`  | `#35312b` | 终端边框                 |
+| `--fl-terminal-ink`   | `#f5f2ea` | 终端文字                 |
+| `--fl-terminal-muted` | `#a8a29a` | 终端次级文字             |
 
 示例：
 
