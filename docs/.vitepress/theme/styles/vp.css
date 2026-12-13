@@ -1,0 +1,105 @@
+/**
+ * VitePress adapter: theme variables and overrides for VitePress-owned UI.
+ * Custom tokens and components live in fl.css.
+ */
+
+:root {
+  --vp-c-bg: var(--fl-bg);
+  --vp-c-bg-alt: #f1ede5;
+  --vp-c-bg-elv: var(--fl-surface);
+  --vp-c-bg-soft: #f1ede5;
+  --vp-c-text-1: var(--fl-ink);
+  --vp-c-text-2: #57534e;
+  --vp-c-text-3: #8a837b;
+  --vp-c-divider: var(--fl-line);
+  --vp-c-border: var(--fl-line-strong);
+  --vp-c-gutter: var(--fl-line);
+
+  --vp-c-brand-1: var(--fl-accent);
+  --vp-c-brand-2: #4f46e5;
+  --vp-c-brand-3: #6366f1;
+  --vp-c-brand-soft: rgba(67, 56, 202, 0.12);
+
+  --vp-c-tip-1: var(--vp-c-brand-1);
+  --vp-c-tip-2: var(--vp-c-brand-2);
+  --vp-c-tip-3: var(--vp-c-brand-3);
+  --vp-c-tip-soft: var(--vp-c-brand-soft);
+
+  --vp-font-family-base:
+    'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --vp-font-family-mono:
+    'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+.dark {
+  --vp-c-bg: var(--fl-bg);
+  --vp-c-bg-alt: #171614;
+  --vp-c-bg-elv: var(--fl-surface);
+  --vp-c-bg-soft: #171614;
+  --vp-c-text-1: var(--fl-ink);
+  --vp-c-text-2: #c7c1b8;
+  --vp-c-text-3: #8a837b;
+  --vp-c-divider: var(--fl-line);
+  --vp-c-border: var(--fl-line-strong);
+  --vp-c-gutter: var(--fl-line);
+
+  --vp-c-brand-2: #818cf8;
+  --vp-c-brand-3: #6366f1;
+  --vp-c-brand-soft: rgba(165, 180, 252, 0.12);
+}
+
+/* Navbar / sidebar */
+
+.VPNavBar {
+  border-bottom: 1px solid var(--fl-line);
+  background: color-mix(in srgb, var(--fl-bg) 88%, transparent);
+  backdrop-filter: blur(14px);
+}
+
+.VPNavBarTitle .title {
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.VPNavBarMenuLink {
+  font-size: 13px;
+}
+
+.VPSidebar {
+  background: var(--fl-bg);
+  border-right: 1px solid var(--fl-line);
+}
+
+.VPSidebarItem .text {
+  font-size: 13px;
+}
+
+.VPSidebarItem.is-active > .item .link > .text {
+  color: var(--fl-accent);
+}
+
+/* Markdown page rhythm */
+
+.vp-doc h1 {
+  letter-spacing: -0.04em;
+}
+
+.vp-doc h2 {
+  letter-spacing: -0.025em;
+}
+
+.vp-doc p,
+.vp-doc li {
+  line-height: 1.75;
+}
+
+.vp-doc a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+/* Code blocks keep the editorial frame without becoming a design system. */
+.vp-doc div[class*='language-'] {
+  border: 1px solid var(--fl-line);
+  border-radius: 12px;
+}
